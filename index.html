@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111b">
+  <title>J.A.R.V.I.S. — Desktop Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Jarvis home">
+        <span class="brand-mark">J</span>
+        <span>J.A.R.V.I.S.<small>PERSONAL AI INTERFACE</small></span>
+      </a>
+      <div class="system-status"><span class="status-dot"></span><span id="statusText">SYSTEM READY</span></div>
+    </header>
+
+    <main class="workspace">
+      <section class="hero" aria-label="Assistant status">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core"><span>J</span></div>
+        <div class="hero-copy">
+          <p class="eyebrow">PERSONAL ASSISTANT</p>
+          <h1>Good <span id="greeting">day</span>.</h1>
+          <p class="subheading">At your service. What can I help you with?</p>
+          <p class="clock" id="clock">--:--:--</p>
+        </div>
+        <div class="hero-decoration">MARK <strong>01</strong><br>DESKTOP SYSTEM</div>
+      </section>
+
+      <section class="assistant-panel" aria-label="Conversation with Jarvis">
+        <div class="panel-heading">
+          <div><p class="eyebrow">SECURE CHANNEL</p><h2>Conversation</h2></div>
+          <button class="clear-button" id="clearButton" type="button" title="Clear conversation">CLEAR</button>
+        </div>
+        <div class="messages" id="messages" aria-live="polite" aria-relevant="additions">
+          <article class="message assistant-message">
+            <div class="avatar">J</div>
+            <div class="message-content"><span class="speaker">J.A.R.V.I.S.</span><p>Good to see you. I’m ready when you are. Ask me anything or use the microphone to speak.</p></div>
+          </article>
+        </div>
+        <div class="suggestions" aria-label="Suggested prompts">
+          <button type="button" class="suggestion" data-prompt="What time is it?">What time is it?</button>
+          <button type="button" class="suggestion" data-prompt="Give me a quick productivity tip.">Productivity tip</button>
+          <button type="button" class="suggestion" data-prompt="Tell me something interesting.">Something interesting</button>
+        </div>
+        <form class="composer" id="chatForm">
+          <button class="icon-button mic-button" id="micButton" type="button" aria-label="Start voice input" title="Voice input">⌁</button>
+          <input id="messageInput" type="text" placeholder="Message J.A.R.V.I.S…" autocomplete="off" maxlength="8000" aria-label="Message J.A.R.V.I.S.">
+          <button class="send-button" type="submit"><span>SEND</span><span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="fine-print">AI responses can be inaccurate. Voice features depend on your system and network.</p>
+      </section>
+    </main>
+    <footer><span>J.A.R.V.I.S. DESKTOP</span><span>INSPIRED BY THE IRON MAN UNIVERSE · NOT AN OFFICIAL MARVEL PRODUCT</span></footer>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
